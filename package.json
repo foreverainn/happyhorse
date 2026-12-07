@@ -77,10 +77,7 @@
     "**/ws": "^8.23.0",
     "**/glob": "^14.0.6",
     "**/tar": "^8.0.2",
-    "**/basic-ftp": "^6.2.4",
     "**/cross-spawn": "^7.1.1",
-    "**/@opentelemetry/core": "^2.8.0",
-    "**/gaxios/uuid": "^11.1.1",
     "**/typescript-estree/minimatch": "^11.0.8",
     "**/test-exclude/minimatch": "^11.0.8"
   }
