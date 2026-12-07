@@ -66,13 +66,22 @@
     "react-star-ratings/react": "^19.3.0",
     "**/minimist": "^1.2.8",
     "**/proxy-addr": "^2.0.8",
-    "**/websocket-driver": "^0.7.5",
+    "**/websocket-driver": "^0.8.3",
     "**/jws": "^4.0.1",
     "**/@grpc/grpc-js": "^1.14.6",
     "firebase-tools/express": "^4.22.3",
     "**/qs": "^6.16.1",
     "**/postcss": "^8.5.31",
     "**/re2js": "2.8.7",
-    "**/postcss-selector-parser": "^6.1.5"
+    "**/postcss-selector-parser": "^6.1.5",
+    "**/ws": "^8.23.0",
+    "**/glob": "^14.0.6",
+    "**/tar": "^8.0.2",
+    "**/basic-ftp": "^6.2.4",
+    "**/cross-spawn": "^7.1.1",
+    "**/@opentelemetry/core": "^2.8.0",
+    "**/gaxios/uuid": "^11.1.1",
+    "**/typescript-estree/minimatch": "^11.0.8",
+    "**/test-exclude/minimatch": "^11.0.8"
   }
 }
